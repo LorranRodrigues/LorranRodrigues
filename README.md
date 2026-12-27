@@ -79,13 +79,6 @@ I have also worked as a Project Manager, including a project that reached the se
 - **Technical Diploma in Software Development**, Senac São Paulo
 - **Technical Diploma in IT**, Senac São Paulo
 
-## Projects on this profile
-
-My professional work lives in private company repositories. Here you will find academic and personal projects:
-
-- [**Raízes do Nordeste**](https://github.com/LorranRodrigues/raizes-nordeste-backend): REST API in plain PHP and MySQL for a restaurant chain, with role-based access control, auditing, data privacy features and Swagger docs.
-- [**Baozi Store**](https://github.com/LorranRodrigues/baozi-store): REST API in Java and Spring Boot for customers, products and orders.
-
 ## Contributions
 
 <picture>

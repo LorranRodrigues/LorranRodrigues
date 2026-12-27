@@ -79,13 +79,6 @@ Também atuei como Gerente de Projetos, incluindo um projeto que alcançou as se
 - **Técnico em Desenvolvimento de Software**, Senac São Paulo
 - **Técnico em Informática**, Senac São Paulo
 
-## Projetos neste perfil
-
-Meu trabalho profissional fica em repositórios privados da empresa. Aqui estão projetos acadêmicos e pessoais:
-
-- [**Raízes do Nordeste**](https://github.com/LorranRodrigues/raizes-nordeste-backend): API REST em PHP puro e MySQL para uma rede de restaurantes, com controle de acesso por papéis, auditoria, LGPD e documentação Swagger.
-- [**Baozi Store**](https://github.com/LorranRodrigues/baozi-store): API REST em Java e Spring Boot para clientes, produtos e pedidos.
-
 ## Contribuições
 
 <picture>
